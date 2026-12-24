@@ -3,10 +3,10 @@
 <h2>👨‍💻 Information Technology Projects:</h2>
 
 - <b>osTicket (Help Desk Ticketing System)</b>
-  - [osTicket: Prerequisites and Installation](https://github.com/Ttdixon0341/osticket-prereqs.git): Deployed and configured an osTicket help desk ticketing system using Microsoft Azure, IIS, PHP, and MySQL. Demonstrates practical IT support and server administration skills.
+  - [osTicket: Prerequisites and Installation](https://github.com/Ttdixon0341/osticket-prereqs.git): Deployed and configured an osTicket help desk ticketing system using Microsoft Azure, IIS, PHP, and MySQL. Good for practical IT support practice and server administration skills.
 
 - <b>Microsoft Azure</b>
-  - [Configuring On-premises Active Directory within Azure VMs](https://github.com/Ttdixon0341/configure-ad): Deployed an Active Directory environment in Microsoft Azure, configuring domain controllers, DNS, Group Policy, and user accounts.
+  - [Configuring On-premises Active Directory within Azure VMs](https://github.com/Ttdixon0341/configure-ad): Deployed an Active Directory environment in Microsoft Azure, configuring domain controllers, DNS, Group Policy, and user accounts. Good for practicing IT support via ADDS.
 
 
 
